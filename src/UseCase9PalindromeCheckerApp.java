@@ -41,4 +41,4 @@ public class UseCase9PalindromeCheckerApp {
 
         scanner.close();
     }
-}
+}5
